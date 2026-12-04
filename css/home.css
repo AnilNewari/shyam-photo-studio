@@ -696,6 +696,14 @@
 }
 
 @media (max-width: 768px) {
+  #home {
+    height: auto;
+    min-height: 100svh;
+    align-items: flex-start;
+    padding-top: calc(var(--nav-h) + 12px);
+    padding-bottom: 128px;
+  }
+  .hero-content { padding-top: 0; }
   .hero-title { font-size: clamp(2.8rem, 12vw, 5rem); }
   .masonry-grid { columns: 2; column-gap: 8px; }
   .masonry-item { margin-bottom: 8px; }
