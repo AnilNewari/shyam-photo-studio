@@ -1,0 +1,152 @@
+/* =========================================================
+   contact.css — Contact Page
+   ========================================================= */
+
+.contact-top-section {
+  padding-top: calc(var(--nav-h) + 48px);
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-items: center;
+  gap: 64px;
+  align-items: start;
+  padding: 0;
+}
+
+/* ── Form ── */
+.contact-form-section { display: none; }
+.form-group {
+  margin-bottom: 20px;
+}
+.form-label {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--fg-muted);
+  margin-bottom: 8px;
+}
+.form-input,
+.form-select,
+.form-textarea {
+  width: 100%;
+  background: rgba(255,240,210,0.04);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 14px 18px;
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  color: var(--fg);
+  transition: border-color var(--duration-fast), box-shadow var(--duration-fast);
+  outline: none;
+  appearance: none;
+}
+.form-input::placeholder,
+.form-textarea::placeholder { color: var(--fg-subtle); }
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(201,169,110,0.1);
+}
+.form-select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23C9A96E' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  background-size: 16px;
+  padding-right: 44px;
+}
+.form-select option { background: var(--surface-2); color: var(--fg); }
+.form-textarea { resize: vertical; min-height: 120px; line-height: 1.6; }
+
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+.form-submit { width: 100%; justify-content: center; margin-top: 8px; padding: 16px 28px; font-size: 0.95rem; }
+.form-success {
+  display: none;
+  padding: 20px 24px;
+  background: rgba(34,197,94,0.08);
+  border: 1px solid rgba(34,197,94,0.25);
+  border-radius: var(--radius-md);
+  font-size: 0.9rem;
+  color: #4ADE80;
+  margin-top: 16px;
+  text-align: center;
+}
+
+/* ── Contact Info ── */
+.contact-info-section {
+  padding-top: 8px;
+  width: 100%;
+  max-width: 680px;
+  margin: 0 auto;
+}
+.contact-info-section .section-label,
+.contact-info-title,
+.contact-info-sub {
+  text-align: center;
+}
+.contact-info-section .section-label { display: block; }
+.contact-info-title {
+  font-family: var(--font-serif);
+  font-size: var(--display-sm);
+  font-weight: 600;
+  color: var(--fg);
+  line-height: 1.1;
+}
+.contact-info-sub {
+  font-size: 0.95rem;
+  color: var(--fg-muted);
+  margin: 12px auto 0;
+  line-height: 1.7;
+  max-width: 560px;
+}
+
+.contact-details { margin-top: 36px; display: flex; flex-direction: column; gap: 20px; }
+.contact-detail-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px 22px;
+  border-radius: var(--radius-lg);
+  background: rgba(255,240,210,0.03);
+  border: 1px solid var(--border);
+  transition: all var(--duration-fast);
+}
+.contact-detail-item:hover { border-color: rgba(201,169,110,0.2); }
+.contact-detail-icon {
+  width: 44px; height: 44px;
+  border-radius: 12px;
+  background: var(--accent-glow);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+.contact-detail-icon svg { width: 20px; height: 20px; }
+.contact-detail-label { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--fg-muted); }
+.contact-detail-value { font-size: 0.92rem; color: var(--fg); margin-top: 3px; font-weight: 500; }
+.contact-detail-value a { transition: color var(--duration-fast); }
+.contact-detail-value a:hover { color: var(--accent); }
+
+.contact-map {
+  margin-top: 28px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  height: 220px;
+  background: var(--surface-2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.contact-map iframe { width: 100%; height: 100%; border: none; filter: grayscale(0.4) invert(0.9); }
+
+@media (max-width: 900px) {
+  .contact-layout { grid-template-columns: 1fr; gap: 48px; }
+  .form-row { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,80 @@
+/* =========================================================
+   variables.css — Shyam Photo Studio Design Tokens
+   ========================================================= */
+
+:root {
+  /* ── Palette ── */
+  --bg:            #100E0A;
+  --surface-1:     #1A1714;
+  --surface-2:     #252118;
+  --surface-3:     #2E2922;
+  --border:        rgba(255, 240, 210, 0.09);
+  --border-strong: rgba(255, 240, 210, 0.18);
+
+  /* ── Text ── */
+  --fg:            #F5F0E8;
+  --fg-muted:      rgba(245, 240, 232, 0.58);
+  --fg-subtle:     rgba(245, 240, 232, 0.35);
+
+  /* ── Accent Gold ── */
+  --accent:        #C9A96E;
+  --accent-light:  #E8C98A;
+  --accent-dark:   #A07840;
+  --accent-glow:   rgba(201, 169, 110, 0.14);
+  --accent-glow-strong: rgba(201, 169, 110, 0.28);
+
+  /* ── Typography ── */
+  --font-serif:    'Cormorant Garamond', Georgia, serif;
+  --font-sans:     'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* ── Display sizes (fluid via clamp) ── */
+  --display-sm:    clamp(2.5rem, 5vw, 4rem);
+  --display-md:    clamp(3rem, 6vw, 5.5rem);
+  --display-lg:    clamp(4rem, 9vw, 8rem);
+
+  /* ── Section padding ── */
+  --section-py:    clamp(64px, 8vw, 120px);
+  --section-px:    clamp(20px, 5vw, 60px);
+
+  /* ── Container ── */
+  --max-w:         1280px;
+  --max-w-narrow:  800px;
+
+  /* ── Radius ── */
+  --radius-sm:     8px;
+  --radius-md:     12px;
+  --radius-lg:     20px;
+  --radius-xl:     28px;
+  --radius-full:   9999px;
+
+  /* ── Shadows ── */
+  --shadow-sm:     0 2px 8px rgba(0,0,0,0.3);
+  --shadow-md:     0 8px 24px rgba(0,0,0,0.4);
+  --shadow-lg:     0 20px 48px rgba(0,0,0,0.5);
+  --shadow-gold:   0 8px 32px rgba(201,169,110,0.25);
+
+  /* ── Transitions ── */
+  --ease:          cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --ease-out:      cubic-bezier(0, 0, 0.2, 1);
+  --duration-fast: 200ms;
+  --duration-base: 350ms;
+  --duration-slow: 600ms;
+
+  /* ── Nav ── */
+  --nav-h:         88px;
+  --nav-h-scrolled: 68px;
+
+  /* ── Z-index ── */
+  --z-nav:         100;
+  --z-overlay:     200;
+  --z-modal:       300;
+  --z-cursor:      9999;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-base: 0ms;
+    --duration-slow: 0ms;
+  }
+}

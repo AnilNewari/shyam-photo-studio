@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Shyam Photo Studio — Best Wedding Photographer in Jaipur</title>
+  <meta name="description" content="Learn about Shyam Photo Studio — Jaipur's trusted photography studio with over a decade of experience capturing weddings and celebrations.">
+  <link rel="canonical" href="https://shyamphotostudio.com/about.html">
+  <meta name="theme-color" content="#100E0A">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <style>
+    .about-page-section { padding: var(--section-py) 0; }
+    .about-page-grid { display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:center; }
+    .about-page-img { width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:var(--radius-xl); }
+    .about-page-values { display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:60px; }
+    .about-value-card { padding:28px; background:rgba(255,240,210,0.03); border:1px solid var(--border); border-radius:var(--radius-lg); }
+    .about-value-icon { width:44px;height:44px;border-radius:12px;background:var(--accent-glow);display:flex;align-items:center;justify-content:center;color:var(--accent);margin-bottom:16px; }
+    .about-value-title { font-family:var(--font-serif);font-size:1.1rem;font-weight:600;color:var(--fg);margin-bottom:8px; }
+    .about-value-desc { font-size:0.86rem;color:var(--fg-muted);line-height:1.65; }
+    @media (max-width:900px) {
+      .about-page-grid { grid-template-columns:1fr;gap:40px; }
+      .about-page-values { grid-template-columns:1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div id="progress-bar"></div>
+  <header id="navbar" role="banner">
+    <nav class="nav-inner" aria-label="Primary navigation">
+      <a href="index.html" class="nav-logo nav-logo--with-img" aria-label="Shyam Photo Studio home">
+        <img src="images/logo.png" alt="Shyam Photo Studio logo" class="nav-logo-img" width="44" height="44">
+        <span class="nav-logo-text">
+          <span class="nav-logo-main">Shyam</span>
+          <span class="nav-logo-sub">Photo Studio</span>
+        </span>
+      </a>
+      <div class="nav-links" role="list">
+        <a href="index.html" class="nav-link" role="listitem">Home</a>
+        <a href="portfolio.html" class="nav-link" role="listitem">Portfolio</a>
+        <a href="services.html" class="nav-link" role="listitem">Services</a>
+        <a href="about.html" class="nav-link  active" role="listitem">About</a>
+        <a href="contact.html" class="nav-link" role="listitem">Contact</a>
+      </div>
+      <div class="nav-right">
+        <a href="tel:+919001243278" class="nav-phone">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +91 90012 43278
+        </a>
+        <a href="contact.html" class="btn btn-gold">Book Now <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        <button class="nav-hamburger" id="nav-hamburger" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle menu">
+          <div class="hamburger-icon" aria-hidden="true"><span></span><span></span><span></span></div>
+        </button>
+      </div>
+    </nav>
+    <div id="mobile-menu" role="dialog" aria-label="Mobile navigation" aria-modal="true">
+      <a href="index.html" class="mobile-nav-link"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Home</a>
+      <a href="portfolio.html" class="mobile-nav-link"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>Portfolio</a>
+      <a href="services.html" class="mobile-nav-link"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="6" rx="2"/><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>Services</a>
+      <a href="about.html" class="mobile-nav-link  active"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M6 20v-2a6 6 0 0 1 12 0v2"/></svg>About</a>
+      <a href="contact.html" class="mobile-nav-link"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>Contact</a>
+      <div class="mobile-menu-divider"></div>
+      <div class="mobile-menu-cta"><a href="contact.html" class="btn btn-gold" style="width:100%;justify-content:center;">Book a Consultation <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="blob blob--md blob--gold" style="top:-80px;left:-80px;" aria-hidden="true"></div>
+      <div class="container--narrow" style="position:relative;z-index:1;">
+        <span class="section-label">Our Story</span>
+        <h1 class="page-hero-title">About <span style="color:var(--accent);font-style:italic;">Shyam Studio</span></h1>
+        <p class="page-hero-sub">A legacy of beautiful photography, rooted in the city of Jaipur.</p>
+      </div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="about-page-section">
+      <div class="container">
+        <div class="about-page-grid">
+          <div class="reveal reveal-left">
+            <img
+              class="about-page-img"
+              src="https://images.unsplash.com/photo-1516214104703-d870798883c5?auto=format&fit=crop&w=900&q=80"
+              alt="Shyam Photo Studio photographer at work"
+              loading="lazy"
+              width="900"
+            >
+          </div>
+          <div class="reveal reveal-right">
+            <span class="section-label">Who We Are</span>
+            <h2 class="section-heading" style="margin-top:12px;">A Family of <span style="color:var(--accent);">Storytellers</span></h2>
+            <div style="margin-top:20px;display:flex;flex-direction:column;gap:14px;">
+              <p>Shyam Photo Studio began with one camera, one vision, and a deep belief that every family deserves to have their most precious moments preserved beautifully. What started as a small studio in Jaipur has grown into one of the city&rsquo;s most trusted photography teams.</p>
+              <p>Over the years, we have had the privilege of documenting thousands of weddings, pre-wedding shoots, birthdays and family celebrations across Rajasthan and beyond. Each event has taught us something new about light, emotion and the art of being present.</p>
+              <p>We are not a large commercial outfit. We are a tight-knit team of passionate photographers and filmmakers who genuinely love what we do &mdash; and it shows in every frame we create.</p>
+            </div>
+            <div style="display:flex;gap:12px;margin-top:28px;flex-wrap:wrap;">
+              <div style="text-align:center;padding:20px 28px;background:rgba(255,240,210,0.04);border:1px solid var(--border);border-radius:16px;">
+                <div style="font-family:var(--font-serif);font-size:2rem;font-weight:700;color:var(--fg);">500+</div>
+                <div style="font-size:0.72rem;font-weight:500;text-transform:uppercase;letter-spacing:0.1em;color:var(--fg-muted);margin-top:4px;">Weddings</div>
+              </div>
+              <div style="text-align:center;padding:20px 28px;background:rgba(255,240,210,0.04);border:1px solid var(--border);border-radius:16px;">
+                <div style="font-family:var(--font-serif);font-size:2rem;font-weight:700;color:var(--fg);">15+</div>
+                <div style="font-size:0.72rem;font-weight:500;text-transform:uppercase;letter-spacing:0.1em;color:var(--fg-muted);margin-top:4px;">Years</div>
+              </div>
+              <div style="text-align:center;padding:20px 28px;background:rgba(255,240,210,0.04);border:1px solid var(--border);border-radius:16px;">
+                <div style="font-family:var(--font-serif);font-size:2rem;font-weight:700;color:var(--fg);">25+</div>
+                <div style="font-size:0.72rem;font-weight:500;text-transform:uppercase;letter-spacing:0.1em;color:var(--fg-muted);margin-top:4px;">Cities</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values -->
+    <section class="about-page-section" style="background:var(--surface-1);">
+      <div class="container">
+        <div class="reveal" style="text-align:center;max-width:640px;margin:0 auto;">
+          <span class="section-label">What Drives Us</span>
+          <h2 class="section-heading">Our <span style="color:var(--accent);">Values</span></h2>
+          <p class="section-sub" style="margin:12px auto 0;">The beliefs that shape how we work and how we see the world through our lens.</p>
+        </div>
+
+        <div class="about-page-values stagger">
+          <article class="about-value-card">
+            <div class="about-value-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg></div>
+            <h3 class="about-value-title">Authenticity First</h3>
+            <p class="about-value-desc">We believe the most powerful photographs are honest ones. We never force a pose or manufacture a moment.</p>
+          </article>
+          <article class="about-value-card">
+            <div class="about-value-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></svg></div>
+            <h3 class="about-value-title">Craft &amp; Excellence</h3>
+            <p class="about-value-desc">We invest in the finest equipment and continuously develop our skills to deliver work that genuinely moves people.</p>
+          </article>
+          <article class="about-value-card">
+            <div class="about-value-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+            <h3 class="about-value-title">People Over Profit</h3>
+            <p class="about-value-desc">We limit our bookings deliberately. Every couple we work with gets our genuine care, attention and our very best work.</p>
+          </article>
+          <article class="about-value-card">
+            <div class="about-value-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <h3 class="about-value-title">Rooted in Jaipur</h3>
+            <p class="about-value-desc">We are proud to call Jaipur home. We know its light, its palaces, its streets &mdash; and we bring that knowledge to every shoot.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="about-page-section" style="text-align:center;">
+      <div class="container--narrow">
+        <span class="section-label" style="display:block;">Begin Your Journey</span>
+        <h2 class="section-heading reveal">Let&rsquo;s Create <span style="color:var(--accent);font-style:italic;">Something Beautiful</span></h2>
+        <p class="section-sub reveal" style="margin:12px auto 32px;">We would love to be a part of your celebration. Reach out today.</p>
+        <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
+          <a href="contact.html" class="btn btn-gold reveal" id="about-enquiry-btn">
+            Start Your Enquiry
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a href="portfolio.html" class="btn btn-glass reveal" id="about-portfolio-btn">View Our Work</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo-main">Shyam</div>
+        <div class="footer-logo-sub">Photo Studio</div>
+        <p class="footer-tagline">Capturing timeless moments across Jaipur and Rajasthan. Available for weddings, events and celebrations across India.</p>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/shyam_photo_studio_jpr/" class="social-icon" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+          <a href="https://www.facebook.com/profile.php?id=61593161082222" class="social-icon" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" class="social-icon" aria-label="YouTube"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></a>
+          <a href="https://wa.me/919001243278" class="social-icon" aria-label="WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Navigate</h3>
+        <ul class="footer-links">
+          <li><a href="index.html" class="footer-link">Home</a></li>
+          <li><a href="portfolio.html" class="footer-link">Portfolio</a></li>
+          <li><a href="services.html" class="footer-link">Services</a></li>
+          <li><a href="about.html" class="footer-link">About Us</a></li>
+          <li><a href="contact.html" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Services</h3>
+        <ul class="footer-links">
+          <li><a href="services.html" class="footer-link">Pre-Wedding Photography</a></li>
+          <li><a href="services.html" class="footer-link">Wedding Photography</a></li>
+          <li><a href="services.html" class="footer-link">Candid Photography</a></li>
+          <li><a href="services.html" class="footer-link">Cinematic Films</a></li>
+          <li><a href="services.html" class="footer-link">LED Wall Services</a></li>
+          <li><a href="services.html" class="footer-link">Birthday &amp; Events</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Contact</h3>
+        <div class="footer-contact-item"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>+91 90012 43278</span></div>
+        <div class="footer-contact-item"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span>shyamlalsain9001@gmail.com</span></div>
+        <div class="footer-contact-item"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg><span>Rawan Ka Choraha, Vayash Colony,<br>Sastary Nagar, Jaipur, India, 302016</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">&copy; <span id="footer-year"></span> Shyam Photo Studio. All rights reserved.</p>
+      <p class="footer-made">Crafted with care in Jaipur, Rajasthan</p>
+    </div>
+  </footer>
+  <script>document.getElementById('footer-year').textContent = new Date().getFullYear();</script>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/gallery.js"></script>
+</body>
+</html>
