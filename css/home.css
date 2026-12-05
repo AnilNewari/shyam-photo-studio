@@ -223,7 +223,7 @@
   max-width: 800px;
   margin: 0 auto;
   padding: 0 var(--section-px);
-  margin-bottom: 80px;
+  margin-bottom: 0;
 }
 .about-manifesto blockquote {
   font-family: var(--font-serif);
